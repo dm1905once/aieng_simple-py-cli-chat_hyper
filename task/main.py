@@ -9,3 +9,13 @@ client = OpenAI(
     base_url=os.getenv("LITELLM_BASE_URL")
 )
 
+# Initiate conversation
+response = client.chat.completions.create(
+    model="gpt-4o-mini",
+    messages=[
+        {"role": "system", "content": "You are an helpful assistant for a simple CLI chat. Only respond with text messages. Get creative with the answers!."},
+        {"role": "user", "content": "What are you?"}
+    ],
+)
+
+print(response.choices[0].message.content)
