@@ -1,13 +1,16 @@
 type: edu
 files:
   - name: test/__init__.py
+    visible: true
     learner_created: false
   - name: test/tests.py
+    visible: true
     learner_created: false
   - name: main.py
     visible: true
     learner_created: false
   - name: tests.py
+    visible: true
     learner_created: false
 feedback_link: https://hyperskill.org/projects/478/stages/2736/implement#comment
 status: Solved
