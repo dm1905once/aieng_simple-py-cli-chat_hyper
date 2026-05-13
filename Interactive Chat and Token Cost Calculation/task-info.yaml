@@ -9,6 +9,15 @@ files:
     learner_created: false
   - name: tests.py
     learner_created: false
+  - name: salida1
+    visible: true
+    learner_created: true
+  - name: salida1.json
+    visible: true
+    learner_created: true
 feedback_link: https://hyperskill.org/projects/478/stages/2737/implement#comment
-status: Unchecked
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 13 May 2026 02:46:58 UTC"
 record: -1
